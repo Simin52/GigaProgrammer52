@@ -1,4 +1,4 @@
-## MySQL база данных
+## `MySQL` база данных
 
 - > ## Для выполнения этого задания используйте WSL или любой другой Linux или Mac!
 
@@ -63,30 +63,31 @@ docker run -d \
   -e MYSQL_PASSWORD=password \
   mysql:8
 ```
-![alt text](image.png)
 
+![alt text](image.png)
 2. Подключиться
 ```shell
 docker exec -it my-mysql mysql -u root -p
 ```
 > Пароль: rootpassword
 
-![alt text](image-1.png)
+![alt text](image-2.png)
 
 ### 3. Выполнить несколько команд в базе дыннх **SQL** для проверки
 
 Получить список баз данных:
 ```sql
-sql
+SHOW DATABASES;
 ```
 Получить версию:
 ```sql
 SELECT version();
 ```
-![alt text](image-2.png)
-
 выйти из БД
 ```sql
 exit
 ```
+![alt text](image-1.png)
+**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
+> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -58,10 +58,6 @@ mkdir my_python_script && cd my_python_script
 ```
 ![alt text](image.png)
 
-![alt text](image-1.png)
-
-![alt text](image-3.png)
-
 создать скрипт:
 ```shell
 echo "print('Hello from Python in Docker')" > script.py
@@ -71,13 +67,12 @@ echo "print('Hello from Python in Docker')" > script.py
 ```shell
 docker run --rm -v "$(pwd)":/app python:alpine python /app/script.py
 ```
-![alt text](image-4.png)
-
 3. Интерактивный **Python** (опционально) - можете повыполенять операторы Python в CLI
 ```shell
 docker run -it --rm python:alpine python
 ```
-![alt text](image-5.png)
-
 выйти из контейнера по `exit`
 
+**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
+
+> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

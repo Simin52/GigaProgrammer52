@@ -58,9 +58,9 @@ docker run -d \
   -e POSTGRES_PASSWORD=mysecretpassword \
   postgres:alpine
 ```
-![alt text](image.png)
-
 Пароль очевиден: `mysecretpassword`
+
+![](image.png)
 
 Подключиться:
 ```shell
@@ -68,12 +68,12 @@ docker exec -it my-postgres psql -U postgres
 ```
 - Выполнить несколько демонстрационных команд, например:
 
+
+![photo](image-1.png)
 Получить список баз данных:
 ```sql
 \l
 ```
-![alt text](image-1.png)
-
 Получить версию:
 ```sql
 SELECT version();
@@ -85,3 +85,6 @@ SELECT version();
 exit
 ```
 
+**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
+
+> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

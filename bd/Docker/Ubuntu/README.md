@@ -54,9 +54,7 @@ docker builder prune -a
 docker run -it --rm ubuntu:latest /bin/bash
 ```
 > Контейнер удалится автоматически (`--rm`)
-
 ![alt text](image.png)
-
 > Если получите такую ошибку:
 ```
 Unable to find image 'ubuntu:latest' locally
@@ -70,17 +68,17 @@ Run 'docker run --help' for more information
 ```shell
 apt update && apt install fastfetch
 ```
-или **fastfetch**, если не находит **neofetch**
-
+или **neofetch**, если не находит **fastfetch**
 ![alt text](image-1.png)
-
-Выполнить fastfetch:
+Выполнить **fastfetch**:
 ```shell
 fastfetch
 ```
 ![alt text](image-2.png)
-
 Выйти из контейнера можно по команде `exit`
 
 > Внимание: этот контейнер удаляется автоматически после выхода из него!
 
+**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
+
+> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

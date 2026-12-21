@@ -21,7 +21,7 @@
 ```shell
 docker stop $(docker ps -q)
 ```
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
+Удалить все остановленные или не запущенные (**Exited**, **Created**) учебные контейнеры:
 ```shell
 docker container prune
 ```
@@ -46,6 +46,7 @@ docker image prune -a
 docker builder prune -a
 ```
 
+- [Подробней про управление Docker в шпаргалке](/content/Docker/DockerReminder.md)
 
 ***
 
@@ -62,20 +63,16 @@ docker run -d \
   --restart unless-stopped \
   portainer/portainer-ce:latest
 ```
-![photo](1.png)
-
+![alt text](image.png)
 [Подключиться через браузер по http://localhost:9000/](http://localhost:9000/)
 
-![photo](2.png)
-
-Создайте пароль администратора (>= 8 символов) и войдите в админ-панель и в ней нажать кнопку **Home** чтобы сделать скриншот панели.
+Создайте пароль администратора (>= 12 символов) и войдите в админ-панель и в ней нажать кнопку **Home** чтобы сделать скриншот панели.
 
 Чтобы получить **токен** для создания пользвателя, смотрите лог этого контейнера:
 ```shell
 docker logs portainer
 ```
-![photo](3.png)
-
+![alt text](image-1.png)
 Альтернатива: без токена
 ```shell
 docker run -d \
@@ -92,6 +89,7 @@ docker run -d \
 - `docker run --rm -v portainer_data:/data portainer/helper-reset-password`
 - Скопируйте логин и пароль после строки "Use the following password to login:"
 
-![photo](4.png)
+![alt text](image-2.png)
+**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
-![photo](5.png)
+> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
