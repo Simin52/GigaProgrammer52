@@ -17,7 +17,7 @@
 
 ## Задача 2
 
-**Дано:** «Если две точки прямой находятся в некоторой плоскости, то эта прямая лежит в этой плоскости».
+**Дано:** 
 **Решение:**
 
 - По определению и основным аксиомам стереометрии (аксиома А2), если две различные точки прямой принадлежат плоскости, то и вся прямая принадлежит этой плоскости;
@@ -33,15 +33,7 @@
 **Дано:** $\overline{(\overline{X} \vee \overline{Y})} \rightarrow (X \wedge Z) \wedge (\overline{X} \rightarrow Y)$.
 **Решение:**
 
-- Применим закон Де Моргана к левой части: $\overline{(\overline{X} \vee \overline{Y})} = X \wedge Y$;
-- Раскроем импликацию в правой части выражения: $\overline{X} \rightarrow Y = X \vee Y$;
-- Перепишем правую часть с учетом преобразования: $(X \wedge Z) \wedge (X \vee Y)$;
-- По закону поглощения для конъюнкции $X \wedge (X \vee Y) = X$, тогда правая часть упрощается до: $X \wedge Z$;
-- Получаем эквивалентное выражение: $(X \wedge Y) \rightarrow (X \wedge Z)$;
-- Раскроем внешнюю импликацию: $\overline{(X \wedge Y)} \vee (X \wedge Z) = \overline{X} \vee \overline{Y} \vee (X \wedge Z)$;
-- Применим закон поглощения $\overline{X} \vee (X \wedge Z) = \overline{X} \vee Z$.
-
-**Ответ:** $\overline{X} \vee \overline{Y} \vee Z$.
+![alt text](image.png)
 
 ---
 
